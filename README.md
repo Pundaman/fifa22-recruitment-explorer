@@ -2,7 +2,7 @@
 
 An interactive Dash web app that helps **club recruitment analysts** decide where to look for players, what they will cost, and which candidates fill a skill gap. Built for DS 650 Data Visualization (NJIT).
 
-**Live app:** _add your Render URL here_
+**Live app:** https://fifa22-recruitment-explorer.onrender.com
 
 ## What's in the app
 
